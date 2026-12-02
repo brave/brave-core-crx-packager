@@ -1,9 +1,8 @@
 engineStrict: true
-minimumReleaseAge: 10080 # minutes; 7 days = 10080
+minimumReleaseAge: 5040 # minutes; 3.5 days = 5040
 minimumReleaseAgeExclude:
   - p3a-config # git sourced
   - adblock-rs
-  - cross-spawn@7.1.0
 allowBuilds:
   adblock-rs: true
 overrides:
