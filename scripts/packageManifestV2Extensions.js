@@ -7,7 +7,7 @@ import fs from 'fs'
 import unzip from 'unzip-crx-3'
 import path from 'path'
 import commander from 'commander'
-import glob from 'glob'
+import { globSync } from 'glob'
 import util from '../lib/util.js'
 import crx from '../lib/crx.js'
 
@@ -41,11 +41,11 @@ const downloadExtension = async (config) => {
   }
 
   const findRoot = (root, file) => {
-    const manifestFile = glob.sync('**/manifest.json', {
+    const manifestFile = globSync('**/manifest.json', {
       cwd: root,
       absolute: true,
       nodir: true
-    })
+    }).sort()
     if (!manifestFile) {
       throw new Error(`${config.name} can not find manifest`)
     }
