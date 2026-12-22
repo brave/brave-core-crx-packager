@@ -30,7 +30,6 @@ class WalletDataFilesUpdater {
 
   async stageFiles (version, outputDir) {
     util.stageDir(this.packageDir, path.join(this.packageDir, 'manifest.json'), version, outputDir)
-    fs.unlinkSync(path.join(outputDir, 'package.json'))
   }
 }
 

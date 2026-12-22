@@ -40,7 +40,7 @@ const downloadExtension = async (config) => {
     return undefined
   }
 
-  const findRoot = (root, file) => {
+  const findRoot = (root, _file) => {
     const manifestFile = globSync('**/manifest.json', {
       cwd: root,
       absolute: true,

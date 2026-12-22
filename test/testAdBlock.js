@@ -7,7 +7,7 @@ import { spawnSync } from 'child_process'
 
 import { generateResourcesFile, preprocess, sanityCheckList } from '../lib/adBlockRustUtils.js'
 
-test('generateResourcesFile', async (t) => {
+test('generateResourcesFile', async (_t) => {
   const tempUserDataDir = fs.mkdtempSync(path.join(tmpdir(), 'generate-resources-file-'))
   const tmpfile = path.join(tempUserDataDir, 'resourcefile')
   return generateResourcesFile(tmpfile).then(() => {
@@ -27,7 +27,7 @@ test('generateResourcesFile', async (t) => {
   })
 })
 
-test('sanityCheckList', async (t) => {
+test('sanityCheckList', async (_t) => {
   // Verify that https://bravesoftware.slack.com/archives/C2FQMN4AD/p1704501704164999 would have been caught
   const corruptedList = fs.readFileSync('./test/elc-1.0.3814-corrupted.txt', { encoding: 'utf8' })
   let failureMessage
@@ -39,7 +39,7 @@ test('sanityCheckList', async (t) => {
   assert.ok(failureMessage.startsWith('corrupted list failed sanity check for'))
 })
 
-test('preprocess', async (t) => {
+test('preprocess', async (_t) => {
   const list = `
     x##x:remove()
     !#if cap_html_filtering
