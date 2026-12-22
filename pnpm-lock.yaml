@@ -51,8 +51,8 @@ importers:
         specifier: 2.20.3
         version: 2.20.3
       fs-extra:
-        specifier: 11.3.4
-        version: 11.3.4
+        specifier: 11.4.1
+        version: 11.4.1
       mkdirp:
         specifier: 3.0.1
         version: 3.0.1
@@ -651,8 +651,8 @@ packages:
     resolution: {integrity: sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==}
     hasBin: true
 
-  fs-extra@11.3.4:
-    resolution: {integrity: sha512-CTXd6rk/M3/ULNQj8FBqBWHYBVYybQ3VPBw0xGKFe3tuH7ytT6ACnvzpIQ3UZtB8yvUKC2cXn1a+x+5EVQLovA==}
+  fs-extra@11.4.1:
+    resolution: {integrity: sha512-KYAb4c9BJQI6QqGKthV68OHe0badztdXJWKo0WtBA9IuCFPTKvE5ZdUBglP833aMjhaSPNO4A5j/EkzZtGlKjA==}
     engines: {node: '>=14.14'}
 
   glob@14.0.6:
@@ -1812,7 +1812,7 @@ snapshots:
       strnum: 2.5.1
       xml-naming: 0.3.0
 
-  fs-extra@11.3.4:
+  fs-extra@11.4.1:
     dependencies:
       graceful-fs: 4.2.8
       jsonfile: 6.1.0

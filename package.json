@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "commander": "2.20.3",
-    "fs-extra": "11.3.4",
+    "fs-extra": "11.4.1",
     "mkdirp": "3.0.1",
     "oxlint": "^1.98.0",
     "p-all": "5.0.1",
