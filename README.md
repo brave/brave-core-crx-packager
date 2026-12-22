@@ -1,6 +1,6 @@
 # Brave Core CRX Packager
 
-The CRX Packager creates and packages CRX files for the components and extensions included with the Brave browser.
+The CRX Packager creates and packages CRX files for the components and extensions included with the Brave browser. For an overview, see [this explainer](https://docs.google.com/document/d/1JZDdCE_Ljfceft6YJjocFCzBqqLoYdojzd8UyH5-7Hw/edit?tab=t.0#heading=h.pylt1axhyaqu) (Brave-internal only).
 
 ## Development
 
