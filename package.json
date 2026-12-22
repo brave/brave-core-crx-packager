@@ -18,11 +18,9 @@
   },
   "devDependencies": {
     "commander": "2.20.3",
-    "eslint": "9.39.5",
-    "eslint-plugin-import": "2.32.0",
     "fs-extra": "11.3.4",
     "mkdirp": "3.0.1",
-    "neostandard": "0.13.0",
+    "oxlint": "^1.98.0",
     "p-all": "5.0.1",
     "rimraf": "6.1.4"
   },
@@ -45,7 +43,8 @@
     "generate-ntp-background-images": "node scripts/generateNTPBackgroundImages.js",
     "generate-ntp-sponsored-images": "node scripts/ntp-sponsored-images/generate",
     "generate-user-model-installer-updates": "node scripts/generateBraveAdsResourcesComponentInputFiles.js",
-    "lint": "eslint lib scripts test",
+    "lint": "oxlint lib scripts test",
+    "lint:fix": "oxlint --fix lib scripts test",
     "package-ad-block": "node ./scripts/packageAdBlock",
     "package-tor-client": "node ./scripts/packageTorClient",
     "package-tor-pluggable-transports": "node ./scripts/packageTorPluggableTransports",

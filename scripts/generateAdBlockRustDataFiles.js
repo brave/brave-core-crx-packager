@@ -124,7 +124,7 @@ const generateDataFilesForCatalogEntry = (entry, mirrorCommitHash) => {
 const generateDataFilesForAllRegions = (mirrorCommitHash) => {
   console.log('Processing per region list updates...')
   return getRegionalLists().then(regions => {
-    return new Promise((resolve, reject) => {
+    return new Promise((resolve, _reject) => {
       const catalogString = JSON.stringify(regions)
       fs.writeFileSync(getOutPath('regional_catalog.json', regionalCatalogComponentId), catalogString)
       getListCatalog().then(listCatalog => {
