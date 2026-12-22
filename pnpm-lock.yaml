@@ -48,8 +48,8 @@ importers:
         version: 0.2.0
     devDependencies:
       commander:
-        specifier: 2.20.3
-        version: 2.20.3
+        specifier: 15.1.0
+        version: 15.1.0
       fs-extra:
         specifier: 11.3.4
         version: 11.3.4
@@ -638,8 +638,9 @@ packages:
     resolution: {integrity: sha512-6F+UYzTaGB+awsTXg0uSJA1/b/B3DDJzpKVRu0UmyI7DmNeaAl2RFHuTGIN6fEgpadRxoXGb7gbC1xo4C3IdyA==}
     hasBin: true
 
-  commander@2.20.3:
-    resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
+  commander@15.1.0:
+    resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
+    engines: {node: '>=22.12.0'}
 
   core-util-is@1.0.3:
     resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
@@ -1794,7 +1795,7 @@ snapshots:
 
   cargo-cp-artifact@0.1.9: {}
 
-  commander@2.20.3: {}
+  commander@15.1.0: {}
 
   core-util-is@1.0.3: {}
 
